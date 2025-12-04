@@ -1,0 +1,28 @@
+import java.util.Scanner;
+
+/**
+ * Write a description of class task17 here.
+ *
+ * @author (your name)
+ * @version (a version number or a date)
+ */
+public class task17
+{
+     public class Task16 {
+    public static void main(String[] args) {
+         Scanner sc = new Scanner(System.in);
+         System.out.print("Enter a number: ");
+        int number = sc.nextInt();
+         int digits = (number == 0) ? 1 : 0;
+         int temp = Math.abs(number);
+ 
+         while (temp > 0) {
+            digits++;
+             temp /= 10;
+         }
+ 
+         System.out.println("Number of digits: " + digits);
+         sc.close();
+     }
+ }
+    }
